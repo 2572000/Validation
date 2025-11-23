@@ -1,0 +1,21 @@
+# For more info on HTTP files go to https://aka.ms/vs/httpfile
+@BaseURL = https://localhost:7065
+
+POST {{BaseURL}}/api/Products-minimal-api
+Content-Type: application/json
+
+{
+  "name": "Sample Product",
+  "description": "this smale des",
+  "sku": "PRD-14345",
+  "price": 19.99,
+  "stockQuantity": 10,
+  "launchDate": "2025-11-01",
+  "category": "Electronics",
+  "imageUrl": "https://example.com/image.jpg",
+  "weight": 2.5,
+  "warrantPeriodMonths": 12,
+  "isReturnable": true,
+  "returnPolicyDescription": "Product can be returned within 30 days.",
+  "tags": ["tag1", "tag2"]
+}
